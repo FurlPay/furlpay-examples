@@ -28,6 +28,8 @@ git clone https://github.com/furlpay/furlpay-examples
 | [`rust-webhooks`](./rust-webhooks) | Rust | Dependency-free signature verification with the `furlpay` crate |
 | [`ai-agent-mcp`](./ai-agent-mcp) | Claude / Cursor / MCP | Let AI agents drive Furlpay via `furlpay-mcp-server` |
 | [`x402-paid-api`](./x402-paid-api) | TypeScript / x402 | Charge AI agents per-request over HTTP 402 stablecoin payments |
+| [`langchain-agent`](./langchain-agent) | LangChain | Agent payment tool with a hard spend cap |
+| [`vercel-ai-sdk`](./vercel-ai-sdk) | Vercel AI SDK | Tool-calling payments with a hard spend cap |
 
 ## Prerequisites
 
